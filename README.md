@@ -1,19 +1,16 @@
 
-<!-- PROFILE HEADER -->
-
 <div align="center">
 
-# 👋 Hi, I'm Kartik
+<!-- HEADER -->
 
-### 💻 Full Stack Web Developer
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Kartik+%F0%9F%91%8B;Full+Stack+Web+Developer;Frontend+%7C+Backend+Developer;Code+%7C+Learn+%7C+Build+%F0%9F%9A%80" />
 
-**Code. Learn. Build. Repeat.**
+<h3>💻 Full Stack Web Developer</h3>
 
-Building modern, responsive and user-friendly web experiences.
+Building Modern, Responsive & User-Friendly Websites.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-ff8565?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_LINK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_LINK)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kartik2231)
+[![GitHub](https://img.shields.io/badge/GitHub-Kartik2231-181717?style=for-the-badge&logo=github)](https://github.com/Kartik2231)
+[![Profile Views](https://komarev.com/ghpvc/?username=Kartik2231&style=for-the-badge&color=00F7FF)](https://github.com/Kartik2231)
 
 </div>
 
@@ -21,43 +18,63 @@ Building modern, responsive and user-friendly web experiences.
 
 ## 👨‍💻 About Me
 
-- 🚀 Passionate Web Developer.
-- 💻 Interested in Full Stack Development.
-- 🌱 Always learning new technologies.
-- 🎯 Focused on building modern websites.
-- ⚡ Love turning ideas into reality.
-- 🤝 Open to collaboration and learning opportunities.
+- 👋 Hi, I'm Kartik.
+- 💻 Passionate Full Stack Web Developer.
+- 🎨 Interested in Frontend Development & UI Design.
+- ⚡ Building responsive and modern websites.
+- 🌱 Currently learning PHP.
+- 🌐 Exploring WordPress CMS.
+- 🚀 Always ready to learn new technologies.
+- 🎯 Goal: Become a professional Full Stack Developer.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ My Tech Stack
 
 ### 🎨 Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
 </p>
 
 ### ⚙️ Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb" />
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-### 🔧 Tools I Use
+### 📚 Currently Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+<img src="https://skillicons.dev/icons?i=php" />
+</p>
+
+### 🌐 CMS Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=wordpress" />
+</p>
+
+### 🔧 Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,mysql" />
 </p>
 
 ---
 
-## 🚀 Currently Learning
+## 📚 My Learning Journey
 
-- ⚛️ React.js
-- 🟢 Node.js
-- 🗄️ Database Management
-- 🌐 Full Stack Development
+| Technology | Learning Focus |
+|:---|:---|
+| 🌐 HTML | Web Structure |
+| 🎨 CSS | Styling & Responsive Design |
+| ⚡ JavaScript | Logic & DOM |
+| ⚛️ React.js | Components, Hooks & State |
+| 🟢 Node.js | Backend Development |
+| 🚀 Express.js | REST APIs & Server |
+| 🐘 PHP | Backend Programming |
+| 🌍 WordPress | CMS & Website Development |
 
 ---
 
@@ -65,15 +82,15 @@ Building modern, responsive and user-friendly web experiences.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Kartik2231&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kartik2231&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kartik2231&theme=tokyonight&hide_border=true" width="48%" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Kartik2231&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 💻 Most Used Languages
+## 💻 Languages Used in My Repositories
 
 <div align="center">
 
@@ -83,15 +100,23 @@ Building modern, responsive and user-friendly web experiences.
 
 ---
 
-## ⭐ Featured Projects
+## 🏆 GitHub Achievements
 
 <div align="center">
 
-| Project | Description | Link |
-|:---|:---|:---|
-| 🌐 Project 1 | My Web Development Project | [View Project](YOUR_PROJECT_LINK) |
-| 🚀 Project 2 | My Creative Website | [View Project](YOUR_PROJECT_LINK) |
-| 💻 Project 3 | My Latest Project | [View Project](YOUR_PROJECT_LINK) |
+<img src="https://github-profile-trophy.vercel.app/?username=Kartik2231&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/Kartik2231?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_My_Repositories-00F7FF?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 
 </div>
 
@@ -101,9 +126,7 @@ Building modern, responsive and user-friendly web experiences.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Kartik2231)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_LINK)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kartik2231)
 
 </div>
 
@@ -113,7 +136,7 @@ Building modern, responsive and user-friendly web experiences.
 
 ### 💡 Code. Learn. Build. Repeat.
 
-**Building a Better Web, One Line of Code at a Time.** 🚀
+**Turning Ideas Into Reality With Code.** 🚀
 
 ⭐ Thanks for visiting my GitHub Profile!
 
