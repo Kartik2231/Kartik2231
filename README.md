@@ -1,16 +1,19 @@
 
 <div align="center">
 
-<!-- HEADER -->
+<!-- ANIMATED HEADER -->
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Kartik+%F0%9F%91%8B;Full+Stack+Web+Developer;Frontend+%7C+Backend+Developer;Code+%7C+Learn+%7C+Build+%F0%9F%9A%80" />
 
 <h3>💻 Full Stack Web Developer</h3>
 
-Building Modern, Responsive & User-Friendly Websites.
+<p>Building Modern, Responsive & User-Friendly Websites.</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Kartik2231-181717?style=for-the-badge&logo=github)](https://github.com/Kartik2231)
-[![Profile Views](https://komarev.com/ghpvc/?username=Kartik2231&style=for-the-badge&color=00F7FF)](https://github.com/Kartik2231)
+<a href="https://github.com/Kartik2231">
+<img src="https://img.shields.io/badge/GitHub-Kartik2231-181717?style=for-the-badge&logo=github" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=Kartik2231&style=for-the-badge&color=00F7FF" />
 
 </div>
 
@@ -82,9 +85,7 @@ Building Modern, Responsive & User-Friendly Websites.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kartik2231&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Kartik2231&theme=tokyonight&hide_border=true" />
+<img src="./profile/stats.svg" width="95%" alt="GitHub Statistics" />
 
 </div>
 
@@ -94,7 +95,17 @@ Building Modern, Responsive & User-Friendly Websites.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartik2231&layout=donut&theme=tokyonight&hide_border=true&langs_count=10" width="450" />
+<img src="./profile/top-langs.svg" width="60%" alt="Most Used Programming Languages" />
+
+</div>
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Kartik2231&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -104,7 +115,7 @@ Building Modern, Responsive & User-Friendly Websites.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Kartik2231&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=Kartik2231&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
 
 </div>
 
@@ -126,7 +137,9 @@ Building Modern, Responsive & User-Friendly Websites.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kartik2231)
+<a href="https://github.com/Kartik2231">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
